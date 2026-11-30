@@ -1,7 +1,7 @@
 # BOOKKEEPER
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.17548-b31b1b.svg)](https://arxiv.org/abs/2611.17548)
-[![Model weights](https://img.shields.io/badge/%F0%9F%A4%97-model%20weights-yellow)](https://huggingface.co/datasets/scaoyx/bookkeeper-data)
+[![Model weights](https://img.shields.io/badge/%F0%9F%A4%97-model%20weights-yellow)](https://huggingface.co/datasets/syxcao/bookkeeper-data)
 
 **Electron Bookkeeping Transformer** simulates chemical reactions at mechanistic resolution. It
 generates arrow-pushing electron movements, which yields candidate elementary steps and complete

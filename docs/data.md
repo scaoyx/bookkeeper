@@ -9,7 +9,7 @@
 
 When a script loads one of these configs, the checkpoint is downloaded on first use to the YAML's
 `checkpoint_path`, and its SHA-256 is checked. To download manually, put the file from the
-[Hugging Face repository](https://huggingface.co/datasets/scaoyx/bookkeeper-data) at that path.
+[Hugging Face repository](https://huggingface.co/datasets/syxcao/bookkeeper-data) at that path.
 
 ## Mechanistic dataset
 
