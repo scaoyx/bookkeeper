@@ -1,0 +1,51 @@
+[project]
+name = "bookkeeper"
+dynamic = ["version"]
+description = "Electron Bookkeeping Transformer: mechanism-level chemical reaction simulation by generating electron movements"
+readme = "README.md"
+requires-python = ">=3.11"
+license-files = ["LICENSE"]
+dependencies = [
+    "torch>=2.4",
+    "pytorch-lightning>=2.4",
+    "rdkit>=2024.9",
+    "omegaconf>=2.3",
+    "click>=8.1",
+    "joblib>=1.4",
+    "lmdb>=1.5",
+    "tqdm>=4.66",
+    "requests>=2.31",
+    "wandb>=0.18",
+]
+
+[project.optional-dependencies]
+dev = ["ruff", "pyright", "pre-commit"]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2611.17548"
+Repository = "https://github.com/scaoyx/bookkeeper"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.dynamic]
+version = { attr = "bookkeeper.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["bookkeeper", "bookkeeper.*"]
+
+[tool.ruff]
+line-length = 119
+target-version = "py311"
+
+[tool.ruff.lint]
+# Explicit rule set so ruff upgrades don't change what CI checks.
+select = ["E4", "E7", "E9", "F", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["bookkeeper"]
+
+[tool.pyright]
+typeCheckingMode = "standard"
+include = ["bookkeeper", "scripts"]

@@ -1,0 +1,4 @@
+checkpoint_path: data/trained_models/bookkeeper_xl_alldata.ckpt
+remote:
+  checkpoint_url: https://huggingface.co/datasets/scaoyx/bookkeeper-data/resolve/main/trained_models/bookkeeper_xl_alldata.ckpt
+  sha256: 8b4fb3f951429d91eae852111bbfbb4aa5565a54cdabc679e622ece09b8b829a

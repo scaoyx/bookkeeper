@@ -1,0 +1,21 @@
+model:
+  dim: 512
+  n_layers: 8
+  nhead: 8
+  dim_feedforward: 2048
+data:
+  num_atoms: 224 # atoms beyond this are cropped to a neighborhood of the reaction center during training
+  num_electrons: 638
+  train_db_path: data/processed/train.lmdb
+  val_db_path: data/processed/val.lmdb
+  shuffle_arrows: true # shuffled-prefix supervision
+training:
+  seed: 2026
+  batch_size: 64 # per GPU; 4 GPUs -> global batch 256
+  num_workers: 16
+  lr: 3.e-4
+  warmup_steps: 100
+trainer:
+  max_steps: 1_000_000
+  val_check_interval: 1000
+  gradient_clip_val: 100.0

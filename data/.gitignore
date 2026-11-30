@@ -1,0 +1,8 @@
+*
+!.gitignore
+!trained_models/
+trained_models/*
+!trained_models/*.yml
+!benchmarks/
+benchmarks/*
+!benchmarks/manifest.json
